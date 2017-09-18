@@ -27,28 +27,28 @@ To try this app, you need Smart Glasses(Android) and a PC with a WWW browser.
 
 1. Connect the Android to WiFi
 1. Run the App on Android
-1. You'll see the message `"Please access to https://XXX.XXX.XXX.XXX:YYYY/"` on the Android screen.
+1. You'll see the message `"Please access to https://XXX.XXX.XXX.XXX:YYYY/"` on the Android screen.  
 ![initial_screen](https://user-images.githubusercontent.com/12380403/30556666-9352cd9e-9ce6-11e7-959f-aa08505d9025.png "initial screen")
 1. On the PC, run the WWW browser and go to the URL above. Please be careful it begins <span style="color:red">`https`</span>, not `http`.
-1. Accept the invalid cert and access to the site. Go on! Don't worry!
+1. Accept the invalid cert and access to the site. Go on! Don't worry!  
 ![procedure_01](https://user-images.githubusercontent.com/12380403/30556747-e294d79e-9ce6-11e7-9495-ffdba6a004e3.png "Accept the invalid cert")
-1. When the page is loaded on the PC WWW browser, the browser will ask you to permit to use a camera. Please permit it. In fact, no camera will be used. Only a microphone and a speaker will be used for voice chat.
+1. When the page is loaded on the PC WWW browser, the browser will ask you to permit to use a camera. Please permit it. In fact, no camera will be used. Only a microphone and a speaker will be used for voice chat.  
 ![procedure_02](https://user-images.githubusercontent.com/12380403/30556789-04b5b2b2-9ce7-11e7-9cbb-ba94b1d9035b.png "Permit your camera")
-1. You will see and hear the remote Smart Glass on the left side. On the Smart Glass side, the local video stream will be started.You can chat each other.
+1. You will see and hear the remote Smart Glass on the left side. On the Smart Glass side, the local video stream will be started.You can chat each other.  
 ![procedure_03](https://user-images.githubusercontent.com/12380403/30556822-1ffb7ef8-9ce7-11e7-8e69-2c0c397dbbb2.png "You'll see the the remote view on the left")
-1. If you push `Capture` button on the PC browser, you'll see the capture on the right side.
+1. If you push `Capture` button on the PC browser, you'll see the capture on the right side.  
 ![procedure_04](https://user-images.githubusercontent.com/12380403/30556876-5422784e-9ce7-11e7-8fca-bd81a3a2c2b3.png "Capture!")
-1. You can draw red lines on the captured picture.
+1. You can draw red lines on the captured picture.  
 ![procedure_05](https://user-images.githubusercontent.com/12380403/30556903-6c4538a8-9ce7-11e7-890a-6783448e4277.png "Draw red lines")
-1. You can `Send` it to the remote Smart Glass.
-![procedure_06](https://user-images.githubusercontent.com/12380403/30556925-8cff99e4-9ce7-11e7-9c8a-a6208bd220dc.png "Send!")
-On the Smart Glass side, the sent image will be shown.
+1. You can `Send` it to the remote Smart Glass.  
+![procedure_06](https://user-images.githubusercontent.com/12380403/30556925-8cff99e4-9ce7-11e7-9c8a-a6208bd220dc.png "Send!")  
+On the Smart Glass side, the sent image will be shown.  
 ![sent_image](https://user-images.githubusercontent.com/12380403/30556947-a531c05a-9ce7-11e7-8015-977f43052df6.png)
 1. On the PC, if you want the Smart Glass to show the local stream, not the sent image, please push `Remote Video Start` button.
-1. On the PC, you can `Capture` anytime and draw red lines as many as you want, and `Send` it to the remote Smart Glass.
+1. On the PC, you can `Capture` anytime and draw red lines as many as you want, and `Send` it to the remote Smart Glass.  
 ![procedure_07](https://user-images.githubusercontent.com/12380403/30556992-cad9cb4a-9ce7-11e7-9f81-705ed58e576b.png)
 
 ## When the Android is not on WiFi...
 If you are off from WiFi, you'll see such a message "After connecting to WIFI, push "RESTART" button below."
-As the message says, please connect to WiFi and after that push "RESTART" button, then you'll see the URL to be connected.
+As the message says, please connect to WiFi and after that push "RESTART" button, then you'll see the URL to be connected.  
 ![no_wifi](https://user-images.githubusercontent.com/12380403/30557007-db171530-9ce7-11e7-8c96-2362ad135042.png "No Wifi")
