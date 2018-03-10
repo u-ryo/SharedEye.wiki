@@ -1,7 +1,7 @@
 # SharedEye
 ## What's this?
 One way WebRTC Android App including a signaling server.
-This app is especially targetting to <span style="color:red">Smart Glasses</span> (arm/x86)(like [Vuzix M100](www.vuzix.com/Products/m100-smart-glasses), [M300](https://www.vuzix.com/Products/m300-smart-glasses), [Epson Moverio BT-300, BT-350](epson.com/moverio-augmented-reality), etc.).
+This app is especially targetting to <span style="color:red">Smart Glasses</span> (arm/x86)(like [Vuzix M100](www.vuzix.com/Products/m100-smart-glasses), [Epson Moverio BT-300, BT-350](epson.com/moverio-augmented-reality), etc. For [Vuzix M300](https://www.vuzix.com/Products/m300-smart-glasses), please use ["m300" branch](https://github.com/u-ryo/SharedEye/tree/m300). Ref:[Issue #1](https://github.com/u-ryo/SharedEye/issues/1)).
 So there's no need to operate on Android App.
 Run the App on Android, access to the URL from a remote WWW browser,
 and share the vision of the glasses on the remote browser.
@@ -50,5 +50,6 @@ On the Smart Glass side, the sent image will be shown.
 
 ## When the Android is not on WiFi...
 If you are off from WiFi, you'll see such a message "After connecting to WIFI, push "RESTART" button below."
-As the message says, please connect to WiFi and after that push "RESTART" button, then you'll see the URL to be connected.  
+As the message says, please connect to WiFi and after that push "RESTART" button, then you'll see the URL to be connected.
+
 ![no_wifi](https://user-images.githubusercontent.com/12380403/30557007-db171530-9ce7-11e7-8c96-2362ad135042.png "No Wifi")
